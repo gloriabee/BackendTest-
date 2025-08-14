@@ -17,7 +17,9 @@ public class CustomersController : ControllerBase
     // Get: api/customers
     [HttpGet]
     public async Task<ActionResult<IEnumerable<Customer>>> GetCustomers() {
-        return await _context.Customers.ToListAsync();
+        var customers = await _context.Customers.ToListAsync();
+        var count = customers.Count; 
+        return customers;
     }
 
 

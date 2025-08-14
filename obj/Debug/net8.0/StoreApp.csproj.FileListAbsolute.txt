@@ -48,3 +48,4 @@ E:\Internship\backend_test\StoreApp\bin\Debug\net8.0\Npgsql.dll
 E:\Internship\backend_test\StoreApp\bin\Debug\net8.0\Npgsql.EntityFrameworkCore.PostgreSQL.dll
 E:\Internship\backend_test\StoreApp\bin\Debug\net8.0\Sprache.dll
 E:\Internship\backend_test\StoreApp\bin\Debug\net8.0\System.Diagnostics.DiagnosticSource.dll
+E:\Internship\backend_test\StoreApp\obj\Debug\net8.0\StoreApp.sourcelink.json
