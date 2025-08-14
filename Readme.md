@@ -10,3 +10,8 @@ We need to install the following necessary package to work with PostgreSQL in .N
 dotnet add package Npgsql.EntityFrameworkCore.PostgreSQL
 ```
 
+### How to run this project
+Go to the terminal and run this command 
+```
+  dotnet run
+```
